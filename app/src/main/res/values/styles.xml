@@ -1,0 +1,3 @@
+<resources><style name="Room" parent="android:Theme.Material.NoActionBar">
+<item name="android:windowBackground">#173A3A</item><item name="android:statusBarColor">#173A3A</item><item name="android:navigationBarColor">#173A3A</item><item name="android:colorAccent">#F4C95D</item>
+<item name="android:windowOptOutEdgeToEdgeEnforcement" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="35">true</item></style></resources>

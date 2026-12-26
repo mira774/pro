@@ -28,7 +28,7 @@ final class GameSound implements JavaAudioDeviceModule.AudioBufferCallback {
         try {
             AudioPlaybackCaptureConfiguration cfg = new AudioPlaybackCaptureConfiguration.Builder(projection)
                 .addMatchingUsage(AudioAttributes.USAGE_MEDIA).addMatchingUsage(AudioAttributes.USAGE_GAME).addMatchingUsage(AudioAttributes.USAGE_UNKNOWN)
-                .excludeUid(Process.myUid()).build();
+                .excludeUid(android.os.Process.myUid()).build();
             int ch = channels == 2 ? AudioFormat.CHANNEL_IN_STEREO : AudioFormat.CHANNEL_IN_MONO;
             rec = new AudioRecord.Builder().setAudioPlaybackCaptureConfig(cfg)
                 .setAudioFormat(new AudioFormat.Builder().setEncoding(AudioFormat.ENCODING_PCM_16BIT).setSampleRate(rate).setChannelMask(ch).build())
